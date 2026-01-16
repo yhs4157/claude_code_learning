@@ -1,0 +1,18 @@
+# PDF Processing Libraries
+PyMuPDF>=1.23.0
+pdfplumber>=0.10.0
+
+# Google Gemini API
+google-generativeai>=0.3.0
+
+# Image Processing
+Pillow>=10.0.0
+
+# Data Handling
+python-dotenv>=1.0.0
+
+# Elasticsearch (optional, for direct indexing)
+elasticsearch>=8.0.0
+
+# Utilities
+tqdm>=4.65.0
